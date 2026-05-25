@@ -1,0 +1,97 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+
+hr{
+    width: 500px;
+}
+#title{
+    font-size: 36px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.board{
+    width: 350px;
+    height: 420px;
+    /* background-color: rgb(103, 103, 195); */
+    margin: 0 auto;
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.tile
+{
+    border: 2px solid lightgrey;
+    width: 60px;
+    height: 60px;
+    margin: 2px;
+
+    color: black;
+    font-size: 36px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.correct{
+    background-color: rgb(61, 191, 61);
+    color: white;
+    border-color: white;
+}
+
+.present{
+    background-color: rgb(209, 209, 78);
+    color: white;
+    border-color: white;
+}
+
+.absent{
+     background-color: rgb(216, 214, 214);
+    color: white;
+    border-color: white;
+}
+
+.keyboard-row{
+    width: 400px;
+    margin: 0 auto;
+    display: flex ;
+    flex-wrap: wrap;
+}
+
+.key-tile{
+    border: 1px solid lightgrey;
+    width: 36px;
+    height: 40px;
+    margin: 1px;
+
+    
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.enter-key-tile{
+    border: 1px solid lightgrey;
+    width: 80px;
+    height: 40px;
+    margin: 1px;
+
+    
+    font-size: 20px;
+    font-weight: bold;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#ans {
+    font-size: 18px;
+    font-weight: bold;
+    margin-top: 15px;
+}
